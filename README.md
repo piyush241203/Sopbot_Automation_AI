@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/.NET-8.0-blue?style=for-the-badge&logo=dotnet" alt=".NET 8">
   <img src="https://img.shields.io/badge/Selenium-WebDriver-green?style=for-the-badge&logo=selenium" alt="Selenium">
   <img src="https://img.shields.io/badge/AI-Groq--LLaMA3-purple?style=for-the-badge" alt="Groq AI">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License">
+  <!-- <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License"> -->
 </p>
 
 ---
@@ -74,7 +74,7 @@ graph TD
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/ShopBot.git
+   git clone https://github.com/piyush241203/Sopbot_Automation_AI.git
    cd ShopBot
    ```
 
