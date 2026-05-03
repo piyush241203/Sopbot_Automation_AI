@@ -1,0 +1,27 @@
+# .NET / C# ignores
+[Bb]in/
+[Oo]bj/
+*.swp
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+.vs/
+.vscode/
+
+# Build artifacts
+*.exe
+*.dll
+*.pdb
+*.nupkg
+
+# ShopBot Data (Sensitive)
+data/
+credentials.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
