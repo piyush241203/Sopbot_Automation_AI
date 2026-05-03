@@ -1,11 +1,11 @@
 # <p align="center">🛍️ ShopBot — AI Shopping Assistant</p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="shopbot_banner_1777817378525.png" alt="ShopBot Banner" width="800">
-</p>
+</p> -->
 
 <p align="center">
-  <b>Automated shopping assistant</b> — buy products on Amazon, Flipkart, Blinkit, and Meesho using plain English commands.
+  <b>Automated shopping assistant</b> — buy products on Amazon and Flipkart using plain English commands.
 </p>
 
 <p align="center">
